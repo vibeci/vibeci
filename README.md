@@ -1,5 +1,7 @@
 # VibeCI
 
+> **Archived.** VibeCI v1 is superseded by [vibeci-freehand](https://github.com/vibeci/vibeci-freehand), which runs the whole job as one agent prompt in a credential-free container and keeps only promotion, checks and auditing in code. This repository is kept read-only for reference.
+
 VibeCI keeps a fork merged with its upstream with no human in the loop.
 Every cycle it fetches upstream, has LLMs review each new upstream commit
 for blatant malice, merges the rest into the fork (an LLM agent in a
